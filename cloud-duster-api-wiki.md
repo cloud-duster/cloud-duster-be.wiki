@@ -46,6 +46,11 @@ cursor 기반으로 최신 데이터부터 불러온다. (`limit` 10개)
 - 최초 진입: 10개씩 불러온다.
 - 이후: 마지막 데이터부터 10개씩 불러온다.
 
+> cursor를 사용하는 경우
+```bash
+GET /memories?cursorId={id}
+```
+
 **Response**
 
 **불러오기 성공**
