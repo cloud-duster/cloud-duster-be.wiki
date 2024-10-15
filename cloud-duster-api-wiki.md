@@ -163,3 +163,55 @@ id로 개별 상세 기억 불러오기
    "created_at": "2024-09-24T14:47:13.000Z"
 }
 ```
+
+# 지운 사진 개수 업데이트하기
+**Syntax**
+```bash
+POST /update-photos-deleted-total
+-d {
+   "count": 2
+}
+```
+
+**Response**
+**업데이트 성공**
+`status code: 200`
+```json
+{
+    "message": "누적된 photos_deleted_count 저장 완료",
+    "totalPhotosDeleted": 12
+}
+```
+
+**업데이트 실패**
+`status code: 500`
+```json
+{
+   "서버 오류"
+}
+```
+
+# 먼지 요약 정보 불러오기
+**Syntax**
+```bash
+GET /cloud-cleanup-summary
+```
+
+**Response**
+**업데이트 성공**
+`status code: 200`
+```json
+{
+    "deletedPhotoCount": 12,
+    "peopleCount": 1,
+    "avgPhotoSize": 0.25
+}
+```
+
+**업데이트 실패**
+`status code: 500`
+```json
+{
+   "서버 에러"
+}
+```
